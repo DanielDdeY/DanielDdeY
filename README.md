@@ -1,4 +1,4 @@
-### ¡Hola! 👋 Soy Daniel Ibarra
+### ¡Hello! 👋 Soy Daniel Ibarra
 
 Soy estudiante de tecnología y desarrollador enfocado principalmente en el **desarrollo Backend** y la **programación de sistemas**, aunque también cuento con experiencia sólida construyendo aplicaciones **Full Stack**. Me apasiona entender cómo funciona el software a bajo nivel, diseñar arquitecturas eficientes y escribir código limpio y seguro.
 
