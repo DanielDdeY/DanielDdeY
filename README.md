@@ -1,10 +1,10 @@
 ### ¡Hello! 👋 Soy Daniel Ibarra
 
-Soy estudiante de tecnología y desarrollador enfocado principalmente en el **desarrollo Backend** y la **programación de sistemas**, aunque también cuento con experiencia sólida construyendo aplicaciones **Full Stack**. Me apasiona entender cómo funciona el software a bajo nivel, diseñar arquitecturas eficientes y escribir código limpio y seguro.
+Soy estudiante de tecnología y desarrollador enfocado principalmente en el **desarrollo Backend** y la **programación de sistemas**, aunque también cuento con experiencia sólida construyendo aplicaciones **Full Stack**. Me apasiona entender cómo funciona el software a bajo nivel y desarrollar aplicaciones que puedan ser aprovechadas por todos.
 
 Actualmente me encuentro profundizando en **Rust** para explorar todo su potencial en rendimiento y seguridad de memoria, además de formarme activamente en **ciberseguridad**. Soy un firme defensor del **software libre y el código abierto (Open Source)**, convencido de que la colaboración abierta impulsa la mejor tecnología.
 
-**Fuera del código:** Cuando me alejo de la terminal, me encanta desconectar explorando y construyendo en **Minecraft** o superando retos en buenos **juegos de plataformas**.
+**Fuera del código:** Suelo escuchar muchos tipos de musica pero principalmente rock. Otro pasatiempo que tengo es el juegar videojuegos, como minecraft, Ark, etc, sobretodo del genero mundo abierto.  
 
 ---
 
