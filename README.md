@@ -49,4 +49,4 @@ Actualmente me encuentro profundizando en **Rust** para explorar todo su potenci
 Estoy abierto a colaborar en proyectos **Open Source**, prácticas o charlar sobre desarrollo backend, Rust y ciberseguridad:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/batallanosibarra-daniel-229914456/)
-[![Portafolio Web](https://img.shields.io/badge/Web_Personal-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://DanielDdeY.github.io)
+[![Portafolio Web](https://img.shields.io/badge/Web_Personal-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://danielddey.github.io/DanielDdeY/)
