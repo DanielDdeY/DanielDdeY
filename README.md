@@ -4,7 +4,10 @@ Soy estudiante de tecnología y desarrollador enfocado principalmente en el **de
 
 Actualmente me encuentro profundizando en **Rust** para explorar todo su potencial en rendimiento y seguridad de memoria, además de formarme activamente en **ciberseguridad**. Soy un firme defensor del **software libre y el código abierto (Open Source)**, convencido de que la colaboración abierta impulsa la mejor tecnología.
 
-**Fuera del código:** Suelo escuchar muchos tipos de musica pero principalmente rock. Otro pasatiempo que tengo es el juegar videojuegos, como minecraft, Ark, etc, sobretodo del genero mundo abierto.  
+**Fuera del código:** Suelo escuchar muchos tipos de musica pero principalmente rock. Otro pasatiempo que tengo es el juegar videojuegos, como minecraft, Ark, etc, sobretodo del genero mundo abierto.
+
+**Visita mi portafolio:** He trabajado en mas de 6 proyectos pero en esta pagina estan los mas destacados:[](https://danielddey.github.io/DanielDdeY/)
+
 
 ---
 
