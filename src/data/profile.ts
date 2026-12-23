@@ -47,7 +47,7 @@ export const profile = {
     es: 'Ingeniería de Software · 7.º ciclo',
     en: 'Software Engineering · 7th semester',
   },
-  experience: { es: '' },
+  experience: { es: '', en: '' } satisfies Text,
   work: {
     es: '',
     en: '',

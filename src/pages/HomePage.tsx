@@ -8,24 +8,29 @@ import { profile } from '../data/profile'
 
 export default function HomePage() {
   const { t, lang } = usePreferences()
+  const experience = profile.experience[lang].trim()
+  const work = profile.work[lang].trim()
+  const hasExperience = Boolean(experience || work)
   return (
     <>
       <Hero />
       <Projects />
       <Stack />
       <section id="study" tabIndex={-1}>
-        <h2>{t('timeline')}</h2>
+        <h2>{t(hasExperience ? 'timeline' : 'study')}</h2>
         <div className="timeline">
           <article>
             <GraduationCap />
             <h3>{profile.education[lang]}</h3>
             <p>{profile.university}</p>
           </article>
-          <article>
-            <BriefcaseBusiness />
-            <h3>{profile.experience[lang]}</h3>
-            <p>{profile.work[lang]}</p>
-          </article>
+          {hasExperience && (
+            <article>
+              <BriefcaseBusiness />
+              {experience && <h3>{experience}</h3>}
+              {work && <p>{work}</p>}
+            </article>
+          )}
         </div>
         <h2>{t('badges')}</h2>
         <div className="grid gap-4 md:grid-cols-3">
@@ -55,7 +60,7 @@ export default function HomePage() {
       </section>
       <section id="about" className="about" tabIndex={-1}>
         <h2>{t('about')}</h2>
-        <p>{profile.about[lang]}</p>
+        {profile.about[lang].trim() && <p>{profile.about[lang]}</p>}
         <p>{profile.personal[lang]}</p>
       </section>
       <Contact />

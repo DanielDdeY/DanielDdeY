@@ -28,6 +28,18 @@ it('presenta el correo y omite el CV en ambos idiomas', () => {
   expect(document.querySelector('a[href$=".pdf"]')).toBeNull()
 })
 
+it('omite los textos vacíos de la trayectoria y la presentación en ambos idiomas', () => {
+  render(<App />)
+  for (const lang of ['es', 'en'] as const) {
+    if (lang === 'en')
+      fireEvent.click(screen.getByRole('button', { name: 'EN · Switch to English' }))
+    expect(document.documentElement.lang).toBe(lang)
+    for (const node of document.querySelectorAll('.timeline article, .timeline h3, #about p')) {
+      expect(node.textContent?.trim()).toBeTruthy()
+    }
+  }
+})
+
 it('recupera el idioma y el tema después de volver a entrar', () => {
   localStorage.setItem('di-theme', 'light')
   const first = render(<App />)
