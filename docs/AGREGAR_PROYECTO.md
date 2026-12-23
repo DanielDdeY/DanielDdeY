@@ -1,0 +1,11 @@
+# Añadir un proyecto
+
+1. Crea `src/projects/<slug>/project.ts` y una carpeta `screens/`. Exporta un objeto de tipo `Project` siguiendo el ejemplo de Vizcash. Elige un `id` único, un orden y un marco (`browser`, `desktop-window` o `phone`). Completa los textos en español e inglés.
+2. Registra el objeto en el arreglo de `src/projects/index.ts`. Se generarán la ficha, la ruta `#/projects/<slug>`, las tecnologías y los controles del visor. Para una ficha sin maqueta, deja vacíos `screens`, `flows` y `tour`.
+3. Usa identificadores de `src/data/technologies.ts`. Si necesitas una tecnología nueva, añádela una sola vez al catálogo. Declara en el proyecto también las tecnologías que solo aparecen en los puntos o los flujos. La ficha muestra la lista completa. La portada cruza cada proyecto con `profile.stack` en `src/data/profile.ts` y cuenta los repositorios de GitHub como uso de Git y GitHub. Actualiza el listado personal y su prueba solo cuando cambie tu perfil en el README.
+4. Cada pantalla exporta por defecto un componente sin propiedades. Cárgala con `lazy(() => import('./screens/Overview'))`. Si varias pantallas comparten datos o navegación, define un `shell` cargado de la misma forma que envuelva a `children`. Usa `useViewer().navigate(id)` para cambiar de pantalla y mantén los datos simulados en memoria.
+5. Envuelve el elemento explicable en `<Anchor name="balance">…</Anchor>` de `features/projects/HotspotLayer`. Se genera el atributo `data-hotspot`. Declara en esa pantalla un punto con `anchor: 'balance'`, un ID único, explicación, funcionamiento original y tecnologías. Opcionalmente enlázalo con `flowId`. Para animar una acción, llama a `showFlow(id)` si `architecture` está activa. Los puntos deben existir al abrir la pantalla.
+6. Define los pasos de `tour` mediante `screenId`, `hotspotId` opcional y texto. Los 60 segundos se reparten entre los pasos. Las personas pueden pausar o avanzar manualmente.
+7. Ejecuta `npm run lint`, `npm run typecheck`, `npm test` y `npm run build`. Revisa la navegación por teclado, ambos idiomas, los puntos en móvil y la ausencia de peticiones de negocio. Las pruebas renderizan las pantallas y validan las referencias.
+
+No incluyas bases de datos, claves ni cuentas reales. Registra en `limits` qué partes se simplificaron y qué afirmaciones faltan por confirmar.

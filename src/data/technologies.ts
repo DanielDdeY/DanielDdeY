@@ -1,0 +1,51 @@
+export const technologies = [
+  { id: 'c', name: 'C', category: 'languages' },
+  { id: 'java', name: 'Java', category: 'languages' },
+  { id: 'dart', name: 'Dart', category: 'languages' },
+  { id: 'typescript', name: 'TypeScript', category: 'languages' },
+  { id: 'javafx', name: 'JavaFX', category: 'frontend' },
+  { id: 'ffm', name: 'Java FFM', category: 'tools' },
+  { id: 'lhm', name: 'LibreHardwareMonitor', category: 'tools' },
+  { id: 'pawnio', name: 'PawnIO', category: 'tools' },
+  { id: 'nvml', name: 'NVML', category: 'tools' },
+  { id: 'igcl', name: 'IGCL', category: 'tools' },
+  { id: 'proc', name: '/proc', category: 'data' },
+  { id: 'hwmon', name: 'hwmon', category: 'tools' },
+  { id: 'rapl', name: 'RAPL', category: 'tools' },
+  { id: 'angular', name: 'Angular', category: 'frontend' },
+  { id: 'flutter', name: 'Flutter', category: 'frontend' },
+  { id: 'react', name: 'React 19', category: 'frontend' },
+  { id: 'javascript', name: 'JavaScript', category: 'frontend' },
+  { id: 'rust', name: 'Rust', category: 'languages' },
+  { id: 'cassandra', name: 'Cassandra', category: 'data' },
+  { id: 'sqlite', name: 'SQLite', category: 'data' },
+  { id: 'linux', name: 'Linux', category: 'tools' },
+  { id: 'git', name: 'Git', category: 'tools' },
+  { id: 'github', name: 'GitHub', category: 'tools' },
+  { id: 'bootstrap', name: 'Bootstrap', category: 'frontend' },
+  { id: 'recharts', name: 'Recharts', category: 'frontend' },
+  { id: 'react-hook-form', name: 'React Hook Form', category: 'frontend' },
+  { id: 'zod', name: 'Zod', category: 'frontend' },
+  { id: 'alova', name: 'Alova', category: 'frontend' },
+  { id: 'spring-boot', name: 'Spring Boot', category: 'backend' },
+  { id: 'security', name: 'Spring Security', category: 'backend' },
+  { id: 'jwt', name: 'JWT', category: 'backend' },
+  { id: 'google', name: 'Google Identity', category: 'tools' },
+  { id: 'jpa', name: 'Spring Data JPA', category: 'data' },
+  { id: 'hibernate', name: 'Hibernate', category: 'data' },
+  { id: 'json-server', name: 'JSON Server', category: 'backend' },
+  { id: 'postgresql', name: 'PostgreSQL', category: 'data' },
+  { id: 'firebase', name: 'Firebase', category: 'data' },
+  { id: 'firestore', name: 'Cloud Firestore', category: 'data' },
+  { id: 'firebase-auth', name: 'Firebase Authentication', category: 'backend' },
+  { id: 'firebase-storage', name: 'Cloud Storage for Firebase', category: 'data' },
+  { id: 'clean-architecture', name: 'Clean Architecture', category: 'tools' },
+  { id: 'solid', name: 'SOLID', category: 'tools' },
+] as const
+export type TechId = (typeof technologies)[number]['id']
+const catalog = new Map<string, string>(technologies.map((t) => [t.id, t.name]))
+export function techName(id: string) {
+  const name = catalog.get(id)
+  if (!name) throw new Error('Unknown techId: ' + id)
+  return name
+}

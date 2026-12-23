@@ -1,0 +1,798 @@
+@font-face {
+  font-family: LMDisplay;
+  src: url('./fonts/cormorant-garamond/files/cormorant-garamond-latin-wght-normal.woff2')
+    format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: LMBody;
+  src: url('./fonts/dm-sans/files/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+.lm-store {
+  --red: #b81020;
+  --wine: #a50e1d;
+  --ink: #1a1714;
+  --sub: #635e56;
+  --paper: #fff;
+  --cream: #faf8f5;
+  --line: #e7e1d9;
+  --edge: #cbc3b8;
+  --ok: #1d7348;
+  --gold: #846222;
+  --side: clamp(14px, 3.2vw, 40px);
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: light;
+  font:
+    400 14px/1.5 LMBody,
+    system-ui,
+    sans-serif;
+  letter-spacing: normal;
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+}
+.lm-store[data-dark='true'] {
+  --red: #c8192b;
+  --wine: #ff8b98;
+  --ink: #f4f1ec;
+  --sub: #c9c0b4;
+  --paper: #121110;
+  --cream: #1a1917;
+  --line: #39362f;
+  --edge: #676159;
+  --ok: #62cf97;
+  --gold: #e4bd78;
+  color-scheme: dark;
+}
+.lm-store p {
+  color: var(--sub);
+  font-size: 15px;
+  margin: 0;
+}
+.lm-store h3 {
+  font:
+    600 clamp(33px, 5.15cqw, 54px)/1.08 LMDisplay,
+    'Times New Roman',
+    serif;
+  letter-spacing: -0.03em;
+  margin: 0 0 12px;
+}
+.lm-store h4 {
+  font:
+    600 26px/1.13 LMDisplay,
+    serif;
+  letter-spacing: -0.02em;
+}
+.lm-store small {
+  color: var(--sub);
+  font-size: 12px;
+}
+.lm-store strong {
+  font-weight: 630;
+}
+.lm-store button:not(.marker):hover {
+  color: var(--wine);
+  background: transparent;
+}
+.lm-store button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.lm-store :is(button, select, input):focus-visible {
+  outline: 2px solid var(--wine);
+  outline-offset: 2px;
+}
+.lm-store svg {
+  stroke-width: 1.6;
+  flex: none;
+}
+.lm-store select,
+.lm-store input:not([type='radio']) {
+  padding: 9px 12px;
+  min-width: 0;
+  border: 1px solid var(--edge);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 2px;
+}
+.lm-store select {
+  cursor: pointer;
+}
+.lm-strip,
+.lm-nav,
+.lm-foot,
+.lm-crumb,
+.lm-links,
+.lm-icons,
+.lm-row,
+.lm-find,
+.lm-toolbar,
+.lm-toolbar label,
+.lm-options,
+.lm-buy,
+.lm-qty,
+.lm-progress,
+.lm-line,
+.lm-totals > div,
+.lm-filters fieldset label,
+.lm-dots,
+.lm-success span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lm-strip {
+  justify-content: center;
+  position: relative;
+  padding: 7px var(--side);
+  font-size: 12px;
+  background: var(--red);
+  color: white;
+  font-weight: 600;
+}
+.lm-strip button {
+  position: absolute;
+  right: var(--side);
+  font-size: 11px;
+  font-weight: 500;
+  gap: 4px;
+}
+.lm-store .lm-strip button:not(.marker):hover {
+  color: white;
+  text-decoration: underline;
+}
+.lm-nav {
+  padding: 10px var(--side);
+  border-bottom: 1px solid var(--line);
+  gap: 2cqw;
+}
+.lm-logo {
+  width: 100px;
+  flex: none;
+}
+.lm-logo img {
+  width: 100%;
+  height: 48px;
+  object-fit: contain;
+}
+.lm-links,
+.lm-cap,
+.lm-btn {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 650;
+}
+.lm-links {
+  gap: 2cqw;
+}
+.lm-links button {
+  text-transform: uppercase;
+  padding: 8px 0;
+  border-bottom: 1px solid transparent;
+  letter-spacing: inherit;
+}
+.lm-links button[aria-pressed='true'] {
+  border-color: currentColor;
+}
+.lm-nav .lm-find {
+  margin-left: auto;
+  width: 21%;
+  background: var(--cream);
+  border-radius: 28px;
+}
+.lm-find {
+  border: 1px solid var(--line);
+  padding: 0 12px;
+  gap: 0;
+  color: var(--sub);
+}
+.lm-store .lm-find input {
+  background: transparent;
+  border: none;
+  width: 100%;
+  font-size: 14px;
+}
+.lm-find input::placeholder {
+  color: var(--sub);
+}
+.lm-icons {
+  gap: 4px;
+}
+.lm-icons button:not(.marker) {
+  position: relative;
+  justify-content: center;
+  width: 36px;
+  height: 40px;
+}
+.lm-icons svg {
+  width: 20px;
+  height: 20px;
+}
+.lm-icons b {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  border-radius: 50%;
+  background: var(--red);
+  color: white;
+  font-size: 10px;
+  min-width: 17px;
+}
+.lm-icons .marker {
+  top: -12px;
+  right: -8px;
+}
+.lm-main {
+  padding: 24px var(--side) 40px;
+}
+.lm-foot {
+  padding: 24px var(--side);
+  justify-content: space-between;
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.lm-crumb {
+  color: var(--sub);
+  font-size: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.lm-toolbar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-block: 1px solid var(--line);
+  margin: 21px 0 24px;
+  padding: 14px 0;
+}
+.lm-toolbar .lm-find {
+  width: 34%;
+  border-color: var(--edge);
+}
+.lm-toolbar select {
+  min-width: 168px;
+}
+.lm-catalog {
+  display: grid;
+  grid-template-columns: 22% minmax(0, 1fr);
+  gap: 4%;
+}
+.lm-row,
+.lm-totals > div {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.lm-filter-title,
+.lm-count {
+  font-size: 13px;
+  min-height: 26px;
+  margin-bottom: 14px;
+}
+.lm-link {
+  width: fit-content;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 450;
+  font-size: 13px;
+  min-height: 28px;
+}
+.lm-count {
+  color: var(--sub);
+}
+.lm-filters {
+  display: grid;
+  gap: 14px;
+}
+.lm-filters fieldset {
+  min-width: 0;
+}
+.lm-filters legend {
+  padding: 16px 0 6px;
+  width: 100%;
+  border-top: 1px solid var(--line);
+}
+.lm-filters fieldset label {
+  cursor: pointer;
+  min-height: 31px;
+  font-size: 13px;
+}
+.lm-filters input {
+  accent-color: var(--ink);
+  width: 16px;
+  height: 16px;
+}
+.lm-filters small {
+  margin-left: auto;
+}
+.lm-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 27px 2.4%;
+}
+.lm-store [data-hotspot='collection'] > .marker {
+  left: -6px;
+  right: auto;
+}
+.lm-store [data-hotspot='filters']:has(.marker) .lm-filter-title {
+  padding-right: 27px;
+}
+.lm-store .lm-role:has(.marker) {
+  padding-right: 24px;
+}
+.lm-card {
+  position: relative;
+}
+.lm-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--cream);
+}
+.lm-tile {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+}
+.lm-tile .lm-cap {
+  display: block;
+  font-size: 10px;
+  margin: 11px 0 3px;
+}
+.lm-tile strong {
+  font-size: 15px;
+  font-weight: 550;
+}
+.lm-tile .lm-row {
+  margin-top: 5px;
+  gap: 4px;
+}
+.lm-tile .lm-row small {
+  font-weight: 400;
+  font-size: 11px;
+}
+.lm-dots {
+  gap: 4px;
+}
+.lm-dots i {
+  width: 11px;
+  height: 11px;
+  border-radius: 100%;
+  border: 1px solid var(--edge);
+}
+.lm-like {
+  justify-content: center;
+}
+.lm-card .lm-like,
+.lm-card .lm-like:not(.marker):hover {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  min-width: 32px;
+  height: 32px;
+  background: var(--paper);
+  border-radius: 50%;
+}
+.lm-like[aria-pressed='true'] svg,
+.lm-icons button[aria-pressed='true'] svg {
+  color: var(--wine);
+  fill: currentColor;
+}
+.lm-btn {
+  justify-content: center;
+  min-height: 44px;
+  line-height: 1.3;
+  background: var(--red);
+  color: white;
+  border: 1px solid transparent;
+  padding: 11px 17px;
+  border-radius: 2px;
+  font-size: 12px;
+}
+.lm-store .lm-btn:not(.marker):hover {
+  color: white;
+  background: #970c1a;
+}
+.lm-store .outline-btn {
+  border-color: var(--ink);
+  color: var(--ink);
+  background: transparent;
+}
+.lm-store .outline-btn:not(.marker):hover,
+.lm-options button[aria-pressed='true']:not(.lm-swatch) {
+  background: var(--ink);
+  color: var(--paper);
+}
+.lm-more {
+  margin: 28px auto 0;
+}
+.lm-mobile-filter {
+  display: none;
+}
+.lm-columns,
+.lm-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 3cqw;
+  align-items: start;
+  margin-top: 22px;
+}
+.lm-detail {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 5cqw;
+}
+.lm-detail > .lm-photo {
+  max-height: 620px;
+}
+.lm-detail h3 {
+  margin: 0;
+}
+.lm-stack,
+.lm-totals {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+.lm-stack label,
+.lm-filters label {
+  gap: 6px;
+}
+.lm-price {
+  font-size: clamp(21px, 3cqw, 27px);
+}
+.lm-options {
+  flex-wrap: wrap;
+  margin: 9px 0;
+  gap: 8px;
+}
+.lm-options button,
+.lm-buy .lm-like {
+  justify-content: center;
+  min-width: 46px;
+  min-height: 44px;
+  padding: 7px 14px;
+  border: 1px solid var(--edge);
+  border-radius: 2px;
+}
+.lm-options .lm-swatch {
+  border-radius: 50%;
+  padding: 3px;
+  min-width: 36px;
+  min-height: 36px;
+}
+.lm-swatch i {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.lm-swatch[aria-pressed='true'],
+.lm-options button:hover {
+  border-color: var(--ink);
+}
+.lm-buy .lm-btn {
+  flex: 1;
+}
+.lm-qty {
+  border: 1px solid var(--edge);
+  justify-content: center;
+  gap: 6px;
+  width: max-content;
+}
+.lm-qty button {
+  width: 32px;
+  height: 42px;
+  justify-content: center;
+}
+.lm-box {
+  border: 1px solid var(--line);
+  padding: clamp(14px, 2.2cqw, 24px);
+  border-radius: 7px;
+  background: var(--paper);
+}
+.lm-tint,
+.lm-backoffice {
+  background: var(--cream);
+}
+.lm-line {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: flex-start;
+  font-size: 14px;
+}
+.lm-line .lm-photo {
+  width: 18%;
+  max-width: 92px;
+}
+.lm-line > div {
+  flex: 1;
+}
+.lm-line > div > button {
+  text-align: left;
+  font-weight: 600;
+}
+.lm-line small,
+.lm-box small {
+  display: block;
+  margin: 4px 0;
+}
+.lm-line .lm-qty button {
+  height: 32px;
+}
+.lm-totals {
+  gap: 10px;
+}
+.lm-totals > div:last-of-type {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  font-size: 17px;
+}
+.lm-gold,
+.lm-notice {
+  color: var(--gold);
+}
+.lm-notice {
+  border: 1px dashed currentColor;
+  padding: 10px;
+  font-size: 13px;
+}
+.lm-error {
+  color: var(--wine);
+}
+.lm-success,
+.lm-box small.lm-success {
+  color: var(--ok);
+}
+.lm-thanks {
+  text-align: center;
+}
+.lm-thanks > svg {
+  background: var(--ok);
+  color: var(--paper);
+  border-radius: 50%;
+  padding: 12px;
+  margin: 0 auto 12px;
+}
+.lm-thanks h3 {
+  margin-top: 8px;
+}
+.lm-progress {
+  margin: 16px 0;
+  gap: 0;
+  align-items: flex-start;
+}
+.lm-progress li {
+  flex: 1;
+  text-align: center;
+  color: var(--sub);
+  font-size: 12px;
+  position: relative;
+  padding: 20px 2px 0;
+}
+.lm-progress li:before {
+  content: '';
+  background: var(--line);
+  height: 2px;
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 100%;
+}
+.lm-progress li:first-child:before {
+  left: 50%;
+  width: 50%;
+}
+.lm-progress li:last-child:before {
+  width: 50%;
+}
+.lm-progress li:after {
+  content: '';
+  border: 1px solid var(--edge);
+  position: absolute;
+  top: 0;
+  left: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--paper);
+}
+.lm-progress li[data-done='true'] {
+  color: var(--ok);
+  font-weight: 700;
+}
+.lm-progress li[data-done='true']:after {
+  background: var(--ok);
+  border-color: var(--ok);
+}
+.lm-role {
+  margin-bottom: 20px;
+}
+.lm-backoffice {
+  padding: 2cqw;
+}
+.lm-backoffice h3 {
+  font-size: 32px;
+}
+.lm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.lm-stats strong {
+  font-size: clamp(16px, 2.1cqw, 21px);
+}
+
+@container (max-width:890px) {
+  .lm-nav .lm-find {
+    display: none;
+  }
+  .lm-icons {
+    margin-left: auto;
+  }
+  .lm-toolbar .lm-find {
+    width: 44%;
+  }
+  .lm-dots {
+    display: none;
+  }
+  .lm-detail {
+    gap: 3cqw;
+    grid-template-columns: 42% minmax(0, 1fr);
+  }
+  .lm-buy {
+    flex-wrap: wrap;
+  }
+  .lm-buy .lm-btn {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .lm-columns {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .lm-line {
+    flex-wrap: wrap;
+  }
+  .lm-line > strong {
+    font-size: 13px;
+  }
+  .lm-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (max-width:700px) {
+  .lm-links {
+    order: 3;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 10px;
+  }
+  .lm-nav {
+    flex-wrap: wrap;
+    padding-block: 8px 2px;
+  }
+  .lm-logo {
+    width: 84px;
+  }
+  .lm-logo img {
+    height: 40px;
+  }
+  .lm-strip {
+    justify-content: space-between;
+    font-size: 10px;
+    gap: 6px;
+  }
+  .lm-strip button {
+    position: static;
+    flex: none;
+    font-size: 10px;
+  }
+  .lm-columns,
+  .lm-detail,
+  .lm-catalog {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .lm-detail > .lm-photo {
+    max-height: 380px;
+    aspect-ratio: 1;
+    object-fit: contain;
+  }
+  .lm-filter-title,
+  .lm-filters {
+    display: none;
+  }
+  .lm-mobile-filter {
+    display: flex;
+    width: 100%;
+    min-height: 38px;
+  }
+  .lm-filters[data-open='true'] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 12px;
+  }
+  .lm-filters fieldset label {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .lm-filters fieldset label input {
+    flex-shrink: 0;
+  }
+  .lm-toolbar {
+    margin: 12px 0;
+  }
+  .lm-toolbar .lm-find,
+  .lm-toolbar label {
+    width: 100%;
+  }
+  .lm-toolbar select {
+    flex: 1;
+    min-width: 0;
+  }
+  .lm-main {
+    padding-block: 18px 24px;
+  }
+  .lm-crumb {
+    margin-bottom: 9px;
+  }
+  .lm-store p {
+    font-size: 14px;
+  }
+  .lm-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+  .lm-tile strong {
+    font-size: 14px;
+  }
+  .lm-tile .lm-cap {
+    font-size: 9px;
+    letter-spacing: 0.04em;
+  }
+  .lm-stack {
+    gap: 14px;
+  }
+  .lm-qty button {
+    height: 38px;
+  }
+  .lm-line .lm-photo {
+    width: 19%;
+  }
+  .lm-line .lm-qty button {
+    width: 25px;
+  }
+  .lm-foot {
+    font-size: 12px;
+    gap: 16px;
+  }
+  .lm-stats .lm-box {
+    padding: 10px;
+  }
+  .lm-stats small {
+    font-size: 10px;
+  }
+  .lm-store select,
+  .lm-store input:not([type='radio']) {
+    font-size: 16px;
+  }
+  .lm-icons {
+    gap: 1px;
+  }
+  .lm-icons .marker {
+    top: -7px;
+  }
+  .lm-options button {
+    font-size: 13px;
+  }
+}
